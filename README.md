@@ -703,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/0367-valid-perfect-square) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -987,4 +988,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1051-height-checker](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/1051-height-checker) |
 | [1859-sorting-the-sentence](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/1859-sorting-the-sentence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
