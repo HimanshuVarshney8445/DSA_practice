@@ -4,10 +4,8 @@ class Solution {
         int i=0,j=people.length-1,count=0;
         while(i<=j){
             int sum = people[i]+people[j];
-            if(sum<=limit){
-                i++;
-                j--;
-            }else j--;
+            if(sum<=limit) i++;
+            j--;
             count++;
         }
         return count;
