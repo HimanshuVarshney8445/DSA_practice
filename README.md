@@ -832,6 +832,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/1791-find-center-of-star-graph) |
 | [2924-find-champion-ii](https://github.com/HimanshuVarshney8445/DSA_practice/tree/master/2924-find-champion-ii) |
 ## Sliding Window
 |  |
